@@ -1,0 +1,14 @@
+streamlit
+langchain
+google-generativeai
+python-dotenv
+langchain-community
+langchain-google-genai
+PyPDF2
+youtube_transcript_api
+fpdf
+python-docx
+googletrans
+gtts
+
+
